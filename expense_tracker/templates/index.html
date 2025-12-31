@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Expense Tracker</h2>
+
+        <form id="expenseForm">
+            <input type="text" id="title" placeholder="Title (Ex: Dinner)" required>
+            <input type="number" id="amount" placeholder="Amount" required>
+
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option value="Food">Food</option>
+                <option value="Travel">Travel</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Bills">Bills</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <input type="date" id="date" required>
+            <textarea id="note" placeholder="Description (optional)"></textarea>
+
+            <button type="submit">Add Expense</button>
+        </form>
+
+        <h3>History</h3>
+        <ul id="history"></ul>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
