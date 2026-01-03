@@ -2,9 +2,11 @@
 Smart, Stylish, and Simple Personal Finance Management
 
 A fully functional expense-tracking application that enables users to add, categorize, and track their daily spending with a modern animated interface. The project uses a lightweight full-stack architecture powered by Flask on backend and HTML/CSS/JS on frontend.
-
+*******************************************************************
+*******************************************************************
 Made by **Pranav Pandey**.
-
+*******************************************************************
+*******************************************************************
 ---
 
 ## ✨ Features
