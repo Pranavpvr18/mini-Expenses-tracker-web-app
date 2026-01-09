@@ -18,8 +18,6 @@ Made by **Pranav Pandey**.
 | Date input for accurate tracking | ✔ |
 | Optional description for each expense | ✔ |
 | Beautiful dark UI with animations | ✔ |
-| Auto-refreshing history view | ✔ |
-| Mobile-friendly layout | ✔ |
 | Backend serves frontend (no 404 errors) | ✔ |
 
 ---
