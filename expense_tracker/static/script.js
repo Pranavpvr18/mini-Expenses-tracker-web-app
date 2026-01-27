@@ -33,4 +33,5 @@ async function loadExpenses(){
         history.appendChild(li);
     });
 }
-loadExpenses();
+loadExpenses(); 
+
