@@ -7,7 +7,7 @@ A fully functional expense-tracking application that enables users to add, categ
 Made by **Pranav Pandey**.
 *******************************************************************
 
----
+-------------------------------------------------------------------
 
 ## ✨ Features
 
